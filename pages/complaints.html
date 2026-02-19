@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Complaints</title>
+  <link rel="stylesheet" href="/public/css/style.css">
+</head>
+<body>
+
+<header>Complaints Portal</header>
+
+<nav>
+  <a href="/">Home</a>
+  <a href="/about">About Us</a>
+  <a href="/complaints">Complaints</a>
+  <a href="/ratings">Ratings</a>
+  <a href="/gallery">Gallery</a>
+  <a href="/contact">Contact</a>
+</nav>
+
+<div class="container">
+  <div class="card">
+    <h2>Raise a Complaint</h2>
+
+    <form id="complaintForm" onsubmit="submitComplaint(event)">
+      <label>Your Name</label>
+      <input type="text" id="name" required>
+
+      <label>Complaint Issue</label>
+      <textarea id="issue" required></textarea>
+
+      <button type="submit">Submit Complaint</button>
+    </form>
+  </div>
+
+  <h2>Recent Complaints</h2>
+  <div id="complaintsList"></div>
+</div>
+
+<footer>© 2026 Serenity Community</footer>
+
+<script src="/public/js/script.js"></script>
+</body>
+</html>

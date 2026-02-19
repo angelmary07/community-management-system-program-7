@@ -1,0 +1,11 @@
+{
+  "name": "community-management-system",
+  "version": "1.0.0",
+  "description": "Community Management System using NodeJS Localhost Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Angel",
+  "license": "ISC"
+}

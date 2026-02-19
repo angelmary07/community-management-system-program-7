@@ -1,0 +1,30 @@
+{
+  "complaints": [
+    {
+      "id": 1,
+      "name": "Rahul",
+      "issue": "Street light not working near Block A",
+      "status": "Pending"
+    },
+    {
+      "id": 2,
+      "name": "Anjali",
+      "issue": "Garbage collection is irregular",
+      "status": "Resolved"
+    }
+  ],
+  "contacts": [
+    {
+      "id": 1,
+      "name": "John",
+      "email": "john@gmail.com",
+      "message": "Need details about community membership."
+    }
+  ],
+  "ratings": {
+    "cleanliness": 4.3,
+    "security": 4.7,
+    "maintenance": 4.1,
+    "events": 4.5
+  }
+}
